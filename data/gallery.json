@@ -1,0 +1,32 @@
+[
+  {
+    "title": "游戏记录",
+    "description": "游戏里的可爱瞬间",
+    "image": "/assets/gallery-1.jpg"
+  },
+  {
+    "title": "影视片段",
+    "description": "喜欢的电影画面",
+    "image": "/assets/gallery-2.jpg"
+  },
+  {
+    "title": "城市日落",
+    "description": "江边的日落时分",
+    "image": "/assets/gallery-3.jpg"
+  },
+  {
+    "title": "生活随拍",
+    "description": "和朋友的日常",
+    "image": "/assets/gallery-4.jpg"
+  },
+  {
+    "title": "可爱日常",
+    "description": "一只毛茸茸的小猫",
+    "image": "/assets/gallery-5.jpg"
+  },
+  {
+    "title": "游戏风景",
+    "description": "云海与晚霞",
+    "image": "/assets/gallery-6.jpg"
+  }
+]
